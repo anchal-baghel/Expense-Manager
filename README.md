@@ -21,11 +21,11 @@ While this project is **actively under development**, I am following industry-st
 ## 🌟 Featured Projects (Completed)
 While I polish this application, I invite you to explore my completed full-stack projects:
 
-| Project Name | Description | Tech Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **Portfolio Website** | My professional space & resume. | React, Netlify | [View Live](https://anchalbaghel.netlify.app/) |
-| **RD Management** | Recurring Deposit system. | Java, Spring Boot | [View Repo](https://github.com/anchal-baghel) |
-| **Transaction Manager** | Personal finance tracker. | Java, React | [View Repo](https://github.com/anchal-baghel) |
+| Project Name | Description | Link |
+| :--- | :--- | :--- |
+| **Portfolio Website** | My professional space & resume. | [View Live](https://anchalbaghel.netlify.app/) |
+| **RD Management** | Recurring Deposit system. | [View Repo](https://github.com/anchal-baghel/RDSystem) |
+| **RdSystem-Backend** | Backend API | [View Repo](https://github.com/anchal-baghel/RdSystem-Backend) |
 
 ---
 
